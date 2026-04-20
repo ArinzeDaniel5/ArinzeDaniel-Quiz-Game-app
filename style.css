@@ -1,0 +1,96 @@
+@import url('https://fonts gooogleapis.com/css2?family=Poppins:wght@300;700&family=Playfair+Display&display=swap');
+body {
+    font-famiy :'Poppins', sans-serif ;
+    background: linear-gradient(135deg,#666eea,#764ba2);
+    display: flex ;
+    justify-content: center ;
+    align-items :center ;
+    height: 100vh;
+    margin: 0;
+}
+.quiz-container {
+    background: #e2e2e2;
+    padding: 25px;
+    border-radius: 15px;
+    width: 350px;
+    text-align:center ;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+h1{
+    font-famiy:'Playfair Display', serif;
+    background: linear-gradient(to right, black,gold);
+    -webkit-background-clip :text ;
+    -webkit-text-fill-color :transparent ;
+}
+#question{
+    margin: 20px 0;
+    font-size:18px;
+    background: purple;
+    border-radius: 30px ;
+    padding: 10px;
+    color: white;
+    height: 5vh;
+}
+.correct{
+    background: #4CAF50 !important ;
+    color: #fff;
+}
+.wrong{
+    background: #f44336 !important ;
+    color: #fff;
+}
+#nextBtn{
+    margin-top:15px;
+    padding: 10px 20px;
+    border: none ;
+    background: #667eea;
+    color: #fff;
+    border-radius: 8px;
+    cursor :pointer ;
+}
+.hidden{
+    display: none ;
+}
+#answers{
+    display:grid;
+    grid-template-columns: repeat(2,100px);
+    gap:20px;
+    border-radius: 45px;
+    height: 25vh;
+    padding: 30px;
+    font-size: 40px ;
+    padding: 5px;
+    margin: 40px;
+    margin-bottom :20px ;
+    }
+.answer-btn{
+    background: black;
+    color: white;
+    border-radius: 5px;
+    border :none ;
+    
+    
+}
+.quizs{
+    background: #667eea;
+    border-radius: 35px;
+}
+#restart{
+    background: black;
+    color: white;
+    padding :20px;
+    border: none ;
+    border-radius: 5px;
+}
+#scoreContainer{
+    color: purple ;
+    text-align:center ;
+    align-items :center ;
+    justify-content: center ;
+    height: 3vh;
+    border-radius: 5px;
+}
+#restart:hover{
+    background: white;
+    color: black;
+}
